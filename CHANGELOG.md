@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.2](https://github.com/Jmainguy/hockey/compare/v1.15.1...v1.15.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** use shared Go workflows v2.1.2 ([3d1a08e](https://github.com/Jmainguy/hockey/commit/3d1a08e26146193631e91a09bc46e8e7564a131d))
+
 ## [1.15.1](https://github.com/Jmainguy/hockey/compare/v1.15.0...v1.15.1) (2026-12-07)
 
 
