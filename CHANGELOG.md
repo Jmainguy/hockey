@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.15.1](https://github.com/Jmainguy/hockey/compare/v1.15.0...v1.15.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/alicebob/miniredis/v2 to v2.41.0 ([#52](https://github.com/Jmainguy/hockey/issues/52)) ([e637481](https://github.com/Jmainguy/hockey/commit/e637481953e31db1d786b244b07ecfdcf79cac8d))
+* **deps:** update module github.com/redis/go-redis/v9 to v9.24.1 ([#51](https://github.com/Jmainguy/hockey/issues/51)) ([c62ed14](https://github.com/Jmainguy/hockey/commit/c62ed1487ccf4ec7537bf22b926227e9410075c5))
+
 ## [1.15.0](https://github.com/Jmainguy/hockey/compare/v1.14.1...v1.15.0) (2026-10-02)
 
 
